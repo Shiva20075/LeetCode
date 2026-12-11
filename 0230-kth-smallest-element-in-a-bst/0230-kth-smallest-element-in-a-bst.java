@@ -18,6 +18,7 @@ class Solution {
 
         List<Integer> l = new ArrayList<>();
         doInorder(root, l);
+        Collections.sort(l);
 
         return l.get(k - 1);
     }
